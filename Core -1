@@ -1,0 +1,85 @@
+# if Statement
+# The if statement executes a block of code only when the condition is True.
+# age = 17
+
+# if age >=18:
+#     print("You are eligible to vote.")
+# else:
+#     print("You are not eligible to vote.")
+
+# if-else Statement
+# The else block executes when the condition is False.
+# NUM = 435636 
+
+# if NUM % 2 == 0:
+#     print("Even Number")
+# else:
+#     print("Odd Number")
+
+# if-elif-else Statement
+# Use elif to check multiple conditions.
+# marks = 29
+# if marks >= 90:
+#     print("Grade A")
+# elif marks >= 70:
+#     print("Grade B")
+# elif marks >= 50:
+#     print("Grade C")
+# elif marks >= 30:
+#     print("Grade D")
+# else:
+#     print("Fail")       
+
+
+# Nested if Statement
+# An if statement inside another if statement.
+# age = 16 
+
+# has_id = True
+
+# if age>=17:
+
+#     if has_id:
+#         print("Entry Allowed")
+#     else:
+#         print("ID Required")
+# else:
+#     print("Under Age")            
+
+# match-case Statement (Python 3.10+)
+
+# The match-case statement is used to compare a value against multiple patterns.
+
+# day = 7
+
+# match day:
+#     case 1:
+#         print("Monday")
+#     case 2:
+#         print("Tuesday")
+#     case 3:
+#         print("Wednesday")
+#     case 4:
+#         print("Invalid day")
+#     case _:   
+#         print("Enter the Valid NUM")
+
+# Syntax of if-elif-else
+
+# if  condition1:
+#     # 
+# elif condition2:
+#     # 
+# else:
+#     # 
+
+# Example Using User Input
+# num = int(input("Enter a number: "))
+
+# if num > 0:
+#     print("Positive Number")
+# elif- num < 0:
+#     print("Negative Number")
+# else:
+#     print("Zero")    
+
