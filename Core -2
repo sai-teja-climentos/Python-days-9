@@ -1,0 +1,288 @@
+# =====================================
+# PYTHON LOOPS, TYPECASTING & EXCEPTIONS
+# =====================================
+
+print("\n========== FOR LOOP EXAMPLES ==========\n")
+
+# Example 1: Print numbers from 1 to 5
+for i in range(1, 6):
+    print(i)
+
+print()
+
+# Example 2: Print each character of a string
+name = "Python"
+for ch in name:
+    print(ch)
+
+print()
+
+# Example 3: Print multiplication table of 5
+for i in range(1, 11):
+    print(f"5 x {i} = {5*i}")
+
+
+# =====================================
+print("\n========== WHILE LOOP EXAMPLES ==========\n")
+
+# Example 1: Print numbers from 1 to 5
+count = 1
+while count <= 5:
+    print(count)
+    count += 1
+
+print()
+
+# Example 2: Countdown
+num = 5
+while num > 0:
+    print(num)
+    num -= 1
+
+print("Blast Off!")
+
+print()
+
+# Example 3: Sum of first 5 numbers
+i = 1
+total = 0
+
+while i <= 5:
+    total += i
+    i += 1
+
+print("Sum =", total)
+
+
+# =====================================
+print("\n========== BREAK EXAMPLES ==========\n")
+
+# Example 1: Stop loop at 3
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+
+print()
+
+# Example 2: Stop when letter 'h' is found
+word = "Python"
+
+for ch in word:
+    if ch == "h":
+        break
+    print(ch)
+
+print()
+
+# Example 3: User enters 0 to stop
+while True:
+    num = int(input("Enter a number (0 to stop): "))
+    if num == 0:
+        print("Loop Stopped")
+        break
+    print("You entered:", num)
+
+
+# =====================================
+print("\n========== CONTINUE EXAMPLES ==========\n")
+
+# Example 1: Skip number 3
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+print()
+
+# Example 2: Skip vowels
+text = "PYTHON"
+
+for ch in text:
+    if ch in "AEIOU":
+        continue
+    print(ch)
+
+print()
+
+# Example 3: Print odd numbers only
+for i in range(1, 11):
+    if i % 2 == 0:
+        continue
+    print(i)
+
+
+# =====================================
+print("\n========== PASS EXAMPLES ==========\n")
+
+# Example 1: Empty loop
+for i in range(5):
+    pass
+
+print("Loop executed using pass")
+
+print()
+
+# Example 2: Empty function
+def my_function():
+    pass
+
+print("Function created successfully")
+
+print()
+
+# Example 3: Empty condition
+age = 18
+
+if age >= 18:
+    pass
+
+print("Condition checked")
+
+
+# =====================================
+print("\n========== NESTED LOOP EXAMPLES ==========\n")
+
+# Example 1: Print coordinates
+for i in range(3):
+    for j in range(3):
+        print(i, j)
+
+print()
+
+# Example 2: Rectangle Pattern
+for i in range(3):
+    for j in range(5):
+        print("*", end=" ")
+    print()
+
+print()
+
+# Example 3: Multiplication Tables
+for i in range(1, 4):
+    print(f"\nTable of {i}")
+    for j in range(1, 11):
+        print(f"{i} x {j} = {i*j}")
+
+
+# =====================================
+print("\n========== TYPECASTING EXAMPLES ==========\n")
+
+# Example 1: String to Integer
+a = "50"
+b = int(a)
+
+print("String:", a)
+print("Integer:", b)
+print("Result:", b + 10)
+
+print()
+
+# Example 2: Integer to Float
+num = 25
+f = float(num)
+
+print("Integer:", num)
+print("Float:", f)
+
+print()
+
+# Example 3: Number to String
+salary = 50000
+
+salary_str = str(salary)
+
+print("Type before:", type(salary))
+print("Type after:", type(salary_str))
+
+print()
+
+# Example 4: List to Tuple
+my_list = [1, 2, 3]
+my_tuple = tuple(my_list)
+
+print(my_tuple)
+
+print()
+
+# Example 5: String to Boolean
+print(bool(""))
+print(bool("Python"))
+
+
+# =====================================
+print("\n========== EXCEPTION HANDLING EXAMPLES ==========\n")
+
+# Example 1: ZeroDivisionError
+
+try:
+    result = 10 / 0
+    print(result)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+print()
+
+# Example 2: ValueError
+
+try:
+    num = int(input("Enter an integer: "))
+    print("You entered:", num)
+
+except ValueError:
+    print("Invalid input. Please enter numbers only.")
+
+print()
+
+# Example 3: Multiple Exceptions
+
+try:
+    num = int(input("Enter a number: "))
+    print(100 / num)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+except ValueError:
+    print("Please enter a valid integer")
+
+print()
+
+# Example 4: try-except-else
+
+try:
+    num = int(input("Enter a number: "))
+
+except ValueError:
+    print("Invalid Input")
+
+else:
+    print("You Entered:", num)
+
+print()
+
+# Example 5: try-except-finally
+
+try:
+    num = int(input("Enter a number: "))
+    print(10 / num)
+
+except Exception as e:
+    print("Error:", e)
+
+finally:
+    print("This block always executes")
+
+
+# =====================================
+print("\n========== USER INPUT FOR LOOP ==========\n")
+
+# Example: Print numbers from 1 to n
+
+n = int(input("Enter a Number: "))
+
+for i in range(1, n + 1):
+    print(i)
+
+print("\nProgram Completed Successfully!")
