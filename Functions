@@ -1,0 +1,555 @@
+# Functions in Python
+
+## What is a Function?
+
+A function is a reusable block of code that performs a specific task.
+
+Instead of writing the same code again and again, we can write it once inside a function and use it whenever required.
+
+## Why do we use Functions?
+
+Functions help us to make programs:
+
+1. **Modular**
+   Large programs can be divided into smaller parts.
+
+2. **Reusable**
+   Write the code once and use it many times.
+
+3. **Readable**
+   Code becomes clean and easy to understand.
+
+4. **Easy to Maintain**
+   If we want to change logic, we can update it in one place.
+
+---
+
+# 1. Basic Function
+
+## Syntax
+
+```python
+def function_name():
+    statements
+```
+
+## Example
+
+```python
+def message():
+    print("Function is working")
+
+message()
+```
+
+## Output
+
+```text
+Function is working
+```
+
+## Explanation
+
+```python
+def message():
+```
+
+This line defines a function named `message`.
+
+```python
+print("Function is working")
+```
+
+This line is the body of the function.
+
+```python
+message()
+```
+
+This line calls the function.
+
+---
+
+# 2. Function Without Parameters
+
+A function without parameters does not take any input.
+
+```python
+def greet():
+    print("Hello, World!")
+
+greet()
+```
+
+## Output
+
+```text
+Hello, World!
+```
+
+---
+
+# 3. Function With Parameters
+
+Parameters allow us to pass values to a function.
+
+```python
+def greet(name):
+    print("Hello,", name)
+
+greet("Ram")
+```
+
+## Output
+
+```text
+Hello, Ram
+```
+
+## Explanation
+
+Here, `name` is a parameter.
+
+When we call:
+
+```python
+greet("Ram")
+```
+
+The value `"Ram"` is passed to the function.
+
+---
+
+# 4. Function With Return Value
+
+A function can return a value using the `return` keyword.
+
+```python
+def add(a, b):
+    return a + b
+
+result = add(10, 20)
+print(result)
+```
+
+## Output
+
+```text
+30
+```
+
+## Explanation
+
+```python
+return a + b
+```
+
+This sends the result back to where the function was called.
+
+---
+
+# 5. Calling a Function Multiple Times
+
+A function can be called many times.
+
+```python
+def greet(name):
+    print("Hello,", name)
+
+greet("Tom")
+greet("Tom1")
+greet("Tom2")
+greet("Tom3")
+greet("Tom4")
+greet("Tom5")
+```
+
+## Output
+
+```text
+Hello, Tom
+Hello, Tom1
+Hello, Tom2
+Hello, Tom3
+Hello, Tom4
+Hello, Tom5
+```
+
+---
+
+# 6. Difference Between print() and return
+
+## print()
+
+`print()` displays output on the screen.
+
+## return
+
+`return` sends a value back from the function.
+
+## Example
+
+```python
+def show():
+    print("Hello print")
+
+def send():
+    return "Hello return"
+
+x = show()
+y = send()
+
+print(x)
+print(y)
+```
+
+## Output
+
+```text
+Hello print
+None
+Hello return
+```
+
+## Explanation
+
+```python
+x = show()
+```
+
+The function `show()` only prints a message. It does not return any value. So `x` becomes `None`.
+
+```python
+y = send()
+```
+
+The function `send()` returns `"Hello return"`. So `y` stores that value.
+
+---
+
+# 7. Default Arguments
+
+Default arguments are used when no value is passed to a function.
+
+```python
+def greet(name="Guest"):
+    print("Welcome", name)
+
+greet()
+greet("Ram")
+```
+
+## Output
+
+```text
+Welcome Guest
+Welcome Ram
+```
+
+## Explanation
+
+In this function:
+
+```python
+def greet(name="Guest"):
+```
+
+`Guest` is the default value.
+
+If we do not pass any name, Python uses `"Guest"`.
+
+---
+
+# 8. Keyword Arguments
+
+Keyword arguments allow us to pass values using parameter names.
+
+```python
+def student(name, age):
+    print(name, age)
+
+student(age=21, name="Ram")
+```
+
+## Output
+
+```text
+Ram 21
+```
+
+## Explanation
+
+Here, we passed values using names:
+
+```python
+age=21
+name="Ram"
+```
+
+So order does not matter.
+
+---
+
+# 9. Arbitrary Arguments (*args)
+
+`*args` is used when we do not know how many values will be passed.
+
+```python
+def total(*numbers):
+    print(sum(numbers))
+
+total(10, 20, 30, 40, 50)
+```
+
+## Output
+
+```text
+150
+```
+
+## Explanation
+
+`*numbers` stores multiple values as a tuple.
+
+Example:
+
+```python
+(10, 20, 30, 40, 50)
+```
+
+Then `sum()` adds all numbers.
+
+---
+
+# 10. Arbitrary Keyword Arguments (**kwargs)
+
+`**kwargs` is used to pass multiple named values.
+
+```python
+def details(**data):
+    print(data)
+
+details(name="Ram", age=21, city="Bangalore")
+```
+
+## Output
+
+```text
+{'name': 'Ram', 'age': 21, 'city': 'Bangalore'}
+```
+
+## Explanation
+
+`**data` stores values as a dictionary.
+
+---
+
+# 11. Local Variables
+
+A variable created inside a function is called a local variable.
+
+It can be used only inside that function.
+
+```python
+def test():
+    x = 100
+    print(x)
+
+test()
+```
+
+## Output
+
+```text
+100
+```
+
+## Important Point
+
+This will give an error:
+
+```python
+def test():
+    x = 100
+
+test()
+print(x)
+```
+
+Because `x` is created inside the function. So it cannot be accessed outside.
+
+---
+
+# 12. Global Variables
+
+A variable created outside a function is called a global variable.
+
+It can be used inside and outside functions.
+
+```python
+x = 100
+
+def test():
+    print(x)
+
+test()
+print(x)
+```
+
+## Output
+
+```text
+100
+100
+```
+
+---
+
+# 13. Using global Keyword
+
+If we want to modify a global variable inside a function, we use the `global` keyword.
+
+```python
+count = 0
+
+def increment():
+    global count
+    count += 1
+
+increment()
+print(count)
+```
+
+## Output
+
+```text
+1
+```
+
+## Explanation
+
+```python
+global count
+```
+
+This tells Python that we want to use the global variable `count`.
+
+Without `global`, Python will treat `count` as a local variable.
+
+---
+
+# 14. Complete Example
+
+```python
+def employee_details(name, age, department="HR"):
+    print("Employee Name:", name)
+    print("Age:", age)
+    print("Department:", department)
+
+employee_details("Ram", 25)
+employee_details("Tom", 28, "IT")
+```
+
+## Output
+
+```text
+Employee Name: Ram
+Age: 25
+Department: HR
+Employee Name: Tom
+Age: 28
+Department: IT
+```
+
+---
+
+# 15. Function Summary Table
+
+| Concept          | Meaning                             | Example                   |
+| ---------------- | ----------------------------------- | ------------------------- |
+| Function         | Reusable block of code              | `def greet():`            |
+| Parameter        | Variable inside function brackets   | `def greet(name):`        |
+| Argument         | Actual value passed                 | `greet("Ram")`            |
+| return           | Sends value back                    | `return a + b`            |
+| Default Argument | Value used if no argument is passed | `name="Guest"`            |
+| Keyword Argument | Passing value using name            | `age=21`                  |
+| *args            | Multiple normal arguments           | `def total(*num):`        |
+| **kwargs         | Multiple named arguments            | `def details(**data):`    |
+| Local Variable   | Variable inside function            | `x = 10` inside function  |
+| Global Variable  | Variable outside function           | `x = 10` outside function |
+
+---
+
+# 16. Practice Questions
+
+## Question 1
+
+Create a function that prints your name.
+
+```python
+def my_name():
+    print("My name is Sai")
+
+my_name()
+```
+
+## Question 2
+
+Create a function that adds two numbers.
+
+```python
+def add(a, b):
+    return a + b
+
+result = add(5, 10)
+print(result)
+```
+
+## Question 3
+
+Create a function using default argument.
+
+```python
+def welcome(name="Student"):
+    print("Welcome", name)
+
+welcome()
+welcome("Ram")
+```
+
+## Question 4
+
+Create a function using *args.
+
+```python
+def total_marks(*marks):
+    print(sum(marks))
+
+total_marks(80, 90, 70, 85)
+```
+
+## Question 5
+
+Create a function using **kwargs.
+
+```python
+def student_info(**info):
+    print(info)
+
+student_info(name="Ram", age=21, course="Python")
+```
+
+---
+
+# Final Important Points
+
+1. Function starts with the `def` keyword.
+2. Function body must have indentation.
+3. Function runs only when we call it.
+4. `print()` displays output.
+5. `return` sends value back.
+6. Parameters receive values.
+7. Arguments are actual values.
+8. `*args` handles multiple values.
+9. `**kwargs` handles multiple named values.
+10. `global` is used to modify global variables inside a function.
