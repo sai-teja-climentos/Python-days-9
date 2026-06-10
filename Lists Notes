@@ -1,0 +1,170 @@
+# Lists in Python
+
+# Lists are one of the most commonly used data structures in Python. A list is an ordered, mutable collection of items. This means:
+
+# Ordered → Items maintain their position (index).
+# Mutable → Items can be changed after creation.
+# Allows duplicates → The same value can appear multiple times.
+# Can store different data types → Integers, strings, floats, booleans, or even other lists.
+
+# Lists are created using square brackets [] with elements separated by commas.
+
+# Creating a List
+# fruits = ["Apple", "Banana", "Mango"]
+# print(fruits)
+
+# Output:
+
+# ['Apple', 'Banana', 'Mango']
+# List with Different Data Types
+# data = [10, "Python", 3.14, True]
+# print(data)
+
+# Output:
+
+# [10, 'Python', 3.14, True]
+# Accessing List Elements
+
+# Lists use indexing, where the first element has index 0.
+
+# fruits = ["Apple", "Banana", "Mango"]
+
+# print(fruits[0])
+# print(fruits[1])
+
+# Output:
+
+# Apple
+# Banana
+# Negative Indexing
+
+# Negative indexes start from the end.
+
+# fruits = ["Apple", "Banana", "Mango"]
+
+# print(fruits[-1])
+
+# Output:
+
+# Mango
+# Modifying List Elements
+# fruits = ["Apple", "Banana", "Mango"]
+
+# fruits[1] = "Orange"
+# print(fruits)
+
+# Output:
+
+# ['Apple', 'Orange', 'Mango']
+# Adding Elements
+# append()
+
+# Adds an item to the end of the list.
+
+# fruits = ["Apple", "Banana"]
+
+# fruits.append("Mango")
+# print(fruits)
+
+# Output:
+
+# ['Apple', 'Banana', 'Mango']
+# insert()
+
+# Adds an item at a specific position.
+
+# fruits.insert(1, "Orange")
+# print(fruits)
+
+# Output:
+
+# ['Apple', 'Orange', 'Banana', 'Mango']
+# Removing Elements
+# remove()
+
+# Removes a specific value.
+
+# fruits.remove("Banana")
+# print(fruits)
+# pop()
+
+# Removes an item by index.
+
+# fruits.pop(1)
+# print(fruits)
+# del
+
+# Deletes an element or the entire list.
+
+# del fruits[0]
+# print(fruits)
+# List Slicing
+
+# Extract multiple elements using slicing.
+
+# numbers = [10, 20, 30, 40, 50]
+
+# print(numbers[1:4])
+
+# Output:
+
+# [20, 30, 40]
+# Looping Through a List
+# fruits = ["Apple", "Banana", "Mango"]
+
+# for fruit in fruits:
+#     print(fruit)
+
+# Output:
+
+# Apple
+# Banana
+# Mango
+# Useful List Functions
+# numbers = [10, 5, 30, 20]
+
+# print(len(numbers))     # Length
+# print(max(numbers))     # Maximum value
+# print(min(numbers))     # Minimum value
+# print(sum(numbers))     # Sum of elements
+
+# Output:
+
+# 4
+# 30
+# 5
+# 65
+# Nested Lists
+
+# A list can contain another list.
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6]
+# ]
+
+# print(matrix[1][2])
+
+# Output:
+
+# 6
+# Example Program
+# students = ["John", "Alice", "Bob"]
+
+# students.append("David")
+
+# for student in students:
+#     print(student)
+
+# Output:
+
+# John
+# Alice
+# Bob
+# David
+# Summary
+# Lists store multiple values in a single variable.
+# Lists are ordered, mutable, and allow duplicate values.
+# Use append(), insert(), remove(), and pop() to modify lists.
+# Access elements using indexes and slices.
+# Lists can contain different data types and even other lists.
